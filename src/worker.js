@@ -1,6 +1,6 @@
 // Temporary password lock while the site is being finished.
-// Password lock is ON. To go live: set LOCKED to false and push.
-const LOCKED = true;
+// Password lock is OFF. To lock the site again: set LOCKED to true and push.
+const LOCKED = false;
 const HASH = "c31430d45bacefec9be016d6593b69331165985d7be8fb778fbeadfc88cab830"; // sha256 of "user:password"
 
 async function sha256(text) {
