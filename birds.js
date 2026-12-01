@@ -28,7 +28,6 @@ const SERIES = [
     ["Yellow-rumped Flycatcher (male)", "yellow-rumped-flycatcher-male", "", "mt"],
     ["Yellow-rumped Flycatcher (female)", "yellow-rumped-flycatcher-female", "", "mt"],
     ["Oriental Magpie Robin", "oriental-magpie-robin", "", "mt"],
-    ["Little Bunting", "little-bunting", "", "mt"],
     ["Streak-breasted Scimitar Babbler", "babbler", "", "mt"]
   ]}
 ];
