@@ -1,11 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://flockhongkong.com/</loc></url>
-  <url><loc>https://flockhongkong.com/birds</loc></url>
-  <url><loc>https://flockhongkong.com/find</loc></url>
-  <url><loc>https://flockhongkong.com/tours</loc></url>
-  <url><loc>https://flockhongkong.com/support</loc></url>
-  <url><loc>https://flockhongkong.com/merch</loc></url>
-  <url><loc>https://flockhongkong.com/crowdfund</loc></url>
-  <url><loc>https://flockhongkong.com/about</loc></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url><loc>https://flockhongkong.com/</loc><xhtml:link rel="alternate" hreflang="en" href="https://flockhongkong.com/"/><xhtml:link rel="alternate" hreflang="zh-HK" href="https://flockhongkong.com/zh/"/></url>
+  <url><loc>https://flockhongkong.com/zh/</loc><xhtml:link rel="alternate" hreflang="en" href="https://flockhongkong.com/"/><xhtml:link rel="alternate" hreflang="zh-HK" href="https://flockhongkong.com/zh/"/></url>
+  <url><loc>https://flockhongkong.com/birds</loc><xhtml:link rel="alternate" hreflang="en" href="https://flockhongkong.com/birds"/><xhtml:link rel="alternate" hreflang="zh-HK" href="https://flockhongkong.com/zh/birds"/></url>
+  <url><loc>https://flockhongkong.com/zh/birds</loc><xhtml:link rel="alternate" hreflang="en" href="https://flockhongkong.com/birds"/><xhtml:link rel="alternate" hreflang="zh-HK" href="https://flockhongkong.com/zh/birds"/></url>
+  <url><loc>https://flockhongkong.com/find</loc><xhtml:link rel="alternate" hreflang="en" href="https://flockhongkong.com/find"/><xhtml:link rel="alternate" hreflang="zh-HK" href="https://flockhongkong.com/zh/find"/></url>
+  <url><loc>https://flockhongkong.com/zh/find</loc><xhtml:link rel="alternate" hreflang="en" href="https://flockhongkong.com/find"/><xhtml:link rel="alternate" hreflang="zh-HK" href="https://flockhongkong.com/zh/find"/></url>
+  <url><loc>https://flockhongkong.com/tours</loc><xhtml:link rel="alternate" hreflang="en" href="https://flockhongkong.com/tours"/><xhtml:link rel="alternate" hreflang="zh-HK" href="https://flockhongkong.com/zh/tours"/></url>
+  <url><loc>https://flockhongkong.com/zh/tours</loc><xhtml:link rel="alternate" hreflang="en" href="https://flockhongkong.com/tours"/><xhtml:link rel="alternate" hreflang="zh-HK" href="https://flockhongkong.com/zh/tours"/></url>
+  <url><loc>https://flockhongkong.com/support</loc><xhtml:link rel="alternate" hreflang="en" href="https://flockhongkong.com/support"/><xhtml:link rel="alternate" hreflang="zh-HK" href="https://flockhongkong.com/zh/support"/></url>
+  <url><loc>https://flockhongkong.com/zh/support</loc><xhtml:link rel="alternate" hreflang="en" href="https://flockhongkong.com/support"/><xhtml:link rel="alternate" hreflang="zh-HK" href="https://flockhongkong.com/zh/support"/></url>
+  <url><loc>https://flockhongkong.com/merch</loc><xhtml:link rel="alternate" hreflang="en" href="https://flockhongkong.com/merch"/><xhtml:link rel="alternate" hreflang="zh-HK" href="https://flockhongkong.com/zh/merch"/></url>
+  <url><loc>https://flockhongkong.com/zh/merch</loc><xhtml:link rel="alternate" hreflang="en" href="https://flockhongkong.com/merch"/><xhtml:link rel="alternate" hreflang="zh-HK" href="https://flockhongkong.com/zh/merch"/></url>
+  <url><loc>https://flockhongkong.com/crowdfund</loc><xhtml:link rel="alternate" hreflang="en" href="https://flockhongkong.com/crowdfund"/><xhtml:link rel="alternate" hreflang="zh-HK" href="https://flockhongkong.com/zh/crowdfund"/></url>
+  <url><loc>https://flockhongkong.com/zh/crowdfund</loc><xhtml:link rel="alternate" hreflang="en" href="https://flockhongkong.com/crowdfund"/><xhtml:link rel="alternate" hreflang="zh-HK" href="https://flockhongkong.com/zh/crowdfund"/></url>
+  <url><loc>https://flockhongkong.com/about</loc><xhtml:link rel="alternate" hreflang="en" href="https://flockhongkong.com/about"/><xhtml:link rel="alternate" hreflang="zh-HK" href="https://flockhongkong.com/zh/about"/></url>
+  <url><loc>https://flockhongkong.com/zh/about</loc><xhtml:link rel="alternate" hreflang="en" href="https://flockhongkong.com/about"/><xhtml:link rel="alternate" hreflang="zh-HK" href="https://flockhongkong.com/zh/about"/></url>
 </urlset>
